@@ -42,7 +42,7 @@
     \vspace{0.15cm}
     {\color{black}\large HT2.HT2 -- 28/11\par}
     \vfill
-    {\color{black}\normalsize So sánh OpenCLIP và SigLIP 2 trên bộ dữ liệu 50 ảnh\par}
+    {\color{black}\normalsize So sánh OpenCLIP và SigLIP 2 trên 50 ảnh chó/mèo\par}
     \vspace*{0.6cm}
   \end{center}
 \end{frame}
@@ -66,7 +66,7 @@
         box/.style={draw=blue!55!black,rounded corners,fill=blue!5,
                     align=center,text width=3.45cm,minimum height=0.8cm},
         arr/.style={-{Stealth[length=2.2mm]},thick,blue!60!black}]
-        \node[box] (q) {Câu mô tả\\``a stop sign''};
+        \node[box] (q) {Câu mô tả\\``a dog''};
         \node[box,below=of q] (rank) {Tính điểm và xếp hạng\\50 ảnh};
         \node[box,below=of rank] (top) {Top-5 ảnh\\ID + điểm phù hợp};
         \draw[arr] (q) -- (rank);
@@ -82,7 +82,8 @@
   \begin{columns}[T,onlytextwidth]
     \column{0.56\textwidth}
       \begin{itemize}
-        \item Mẫu thử: \textbf{50 ảnh COCO val2017}, lấy 5 ảnh cho mỗi khái niệm của 10 truy vấn.
+        \item Mẫu thử: \textbf{50 ảnh COCO val2017}, gồm 25 ảnh chó và 25 ảnh mèo.
+        \item Loại ảnh có nhãn động vật COCO khác; giữ nguồn ảnh và license.
         \item Lưu nhãn đối tượng tham khảo, URL ảnh và license; nhãn không tham gia chấm điểm.
         \item Xem contact sheet rồi gán thủ công ID phù hợp cho từng truy vấn \textbf{trước khi chạy mô hình}.
       \end{itemize}
@@ -90,8 +91,8 @@
         Không dùng kết quả xếp hạng của mô hình để tạo ground truth.
       \end{alertblock}
     \column{0.40\textwidth}
-      \begin{block}{10 khái niệm truy vấn}
-        Chó; xe đạp; nhóm đồ ăn; bồn rửa; máy bay; dụng cụ thể thao; bàn ăn; mèo; ô tô/xe buýt; biển STOP.
+      \begin{block}{10 truy vấn}
+        Năm cách diễn đạt truy vấn về chó và năm cách diễn đạt về mèo; ground truth xác nhận theo nội dung ảnh.
       \end{block}
       \smallnote{Mẫu COCO được tạo trong notebook Kaggle; nhóm cần duyệt ảnh và điều kiện license trước khi đóng gói.}
   \end{columns}
@@ -106,7 +107,7 @@
     method/.style={draw=teal!65!black,rounded corners,fill=teal!6,
                    align=center,text width=2.8cm,minimum height=1.0cm},
     arr/.style={-{Stealth[length=2.2mm]},thick,blue!60!black}]
-    \node[box,text width=4.2cm] (inputs) at (4.3,1.7) {50 ảnh + 10 câu truy vấn};
+    \node[box,text width=4.2cm] (inputs) at (4.3,1.7) {25 ảnh chó + 25 ảnh mèo; 10 truy vấn};
     \node[method] (clip) at (2.1,0) {OpenCLIP\\cosine ảnh--văn bản};
     \node[method] (sig) at (6.5,0) {SigLIP 2\\cosine ảnh--văn bản};
     \node[box] (out) at (4.3,-1.6) {Top-5 và Hit@5};
@@ -208,14 +209,14 @@
     \column{0.42\textwidth}
       \begin{block}{Trình tự demo}
         \begin{enumerate}
-          \item Chọn một truy vấn có kết quả tốt theo bảng chạy thật.
-          \item Chạy truy vấn thứ hai có lỗi hoặc khác biệt thứ hạng.
-          \item Thay đổi cách diễn đạt và quan sát thứ hạng mới.
+          \item Mở Gradio, nhập \texttt{a dog} hoặc \texttt{a cat}.
+          \item So sánh Top-K ảnh giữa hai cột mô hình.
+          \item Đổi cách diễn đạt và quan sát thứ hạng thay đổi.
         \end{enumerate}
       \end{block}
       \small
-      Ví dụ truy vấn để thử: \texttt{a bicycle}, \texttt{a stop sign}.\\
-      \textbf{Không kết luận truy vấn nào tốt trước khi xem kết quả thật.}
+      Chạy cell Gradio cuối notebook sau khi model và ảnh đã tải.\\
+      \textbf{Link share công khai khi \texttt{share=True}.}
     \column{0.54\textwidth}
       \begin{block}{Chèn kết quả sau khi chạy notebook}
         \centering
@@ -228,7 +229,7 @@
           \bottomrule
         \end{tabular}
       \end{block}
-      \smallnote{Dùng ảnh từ contact sheet/top-5 trong notebook để thay bảng minh họa trước khi quay video.}
+      \smallnote{Dùng ảnh từ Gradio/contact sheet để thay bảng minh họa trước khi quay video.}
   \end{columns}
 \end{frame}
 
