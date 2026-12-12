@@ -10,15 +10,31 @@ MODELS = {
     "OpenCLIP": "laion/CLIP-ViT-B-16-laion2B-s34B-b88K",
     "SigLIP2": "google/siglip2-base-patch16-224",
 }
+FALLBACK_MODELS = {
+    "OpenCLIP": "openai/clip-vit-base-patch16",
+}
 DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
-PATHS = sorted(p for p in Path("data/images").glob("*")
-               if p.suffix.lower() in {".jpg", ".jpeg", ".png", ".webp"})
+PATHS = sorted(
+    p for p in Path("data/images").glob("*")
+    if p.suffix.lower() in {".jpg", ".jpeg", ".png", ".webp"}
+)
 
 
 @lru_cache(maxsize=None)
 def load(name):
-    model = AutoModel.from_pretrained(MODELS[name]).to(DEVICE).eval()
-    return model, AutoProcessor.from_pretrained(MODELS[name])
+    model_id = MODELS[name]
+    try:
+        model = AutoModel.from_pretrained(model_id).to(DEVICE).eval()
+        processor = AutoProcessor.from_pretrained(model_id)
+        return model, processor
+    except ValueError:
+        fallback_id = FALLBACK_MODELS.get(name)
+        if not fallback_id:
+            raise
+        print(f"[Lưu ý] {model_id} không có config.json chuẩn Transformers; chuyển sang {fallback_id}")
+        model = AutoModel.from_pretrained(fallback_id).to(DEVICE).eval()
+        processor = AutoProcessor.from_pretrained(fallback_id)
+        return model, processor
 
 
 def normalize(out):
