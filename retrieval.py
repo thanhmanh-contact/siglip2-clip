@@ -27,11 +27,11 @@ def load(name):
         model = AutoModel.from_pretrained(model_id).to(DEVICE).eval()
         processor = AutoProcessor.from_pretrained(model_id)
         return model, processor
-    except ValueError:
+    except (ValueError, OSError):
         fallback_id = FALLBACK_MODELS.get(name)
         if not fallback_id:
             raise
-        print(f"[Lưu ý] {model_id} không có config.json chuẩn Transformers; chuyển sang {fallback_id}")
+        print(f"[Lưu ý] {model_id} không tương thích trực tiếp với Transformers; chuyển sang {fallback_id}")
         model = AutoModel.from_pretrained(fallback_id).to(DEVICE).eval()
         processor = AutoProcessor.from_pretrained(fallback_id)
         return model, processor
