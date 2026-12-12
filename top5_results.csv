@@ -1,0 +1,101 @@
+﻿query_id,query,method,rank,image_id,score,is_relevant,relevant_ids,object_labels
+Q01,a golden dog jumping up on green grass to catch a yellow frisbee,OpenCLIP,1,img23,0.33224254846572876,False,img04,"car, dog, frisbee"
+Q01,a golden dog jumping up on green grass to catch a yellow frisbee,OpenCLIP,2,img04,0.32760584354400635,True,img04,"dog, frisbee"
+Q01,a golden dog jumping up on green grass to catch a yellow frisbee,OpenCLIP,3,img17,0.30303746461868286,False,img04,"dog, frisbee"
+Q01,a golden dog jumping up on green grass to catch a yellow frisbee,OpenCLIP,4,img18,0.2360609471797943,False,img04,dog
+Q01,a golden dog jumping up on green grass to catch a yellow frisbee,OpenCLIP,5,img01,0.2057463526725769,False,img04,"dog, person, truck"
+Q01,a golden dog jumping up on green grass to catch a yellow frisbee,SigLIP2,1,img04,0.16960586607456207,True,img04,"dog, frisbee"
+Q01,a golden dog jumping up on green grass to catch a yellow frisbee,SigLIP2,2,img23,0.14413972198963165,False,img04,"car, dog, frisbee"
+Q01,a golden dog jumping up on green grass to catch a yellow frisbee,SigLIP2,3,img17,0.12975452840328217,False,img04,"dog, frisbee"
+Q01,a golden dog jumping up on green grass to catch a yellow frisbee,SigLIP2,4,img18,0.06357656419277191,False,img04,dog
+Q01,a golden dog jumping up on green grass to catch a yellow frisbee,SigLIP2,5,img06,0.028854399919509888,False,img04,"backpack, dog, handbag, person, umbrella"
+Q02,a dog wearing a green hat sitting inside a dark truck cab near the window and mirror,OpenCLIP,1,img02,0.33191773295402527,True,img02,"dog, person, truck"
+Q02,a dog wearing a green hat sitting inside a dark truck cab near the window and mirror,OpenCLIP,2,img01,0.31884387135505676,False,img02,"dog, person, truck"
+Q02,a dog wearing a green hat sitting inside a dark truck cab near the window and mirror,OpenCLIP,3,img21,0.30425745248794556,False,img02,"car, cell phone, dog, person, truck"
+Q02,a dog wearing a green hat sitting inside a dark truck cab near the window and mirror,OpenCLIP,4,img14,0.2595564126968384,False,img02,"bed, dog, truck"
+Q02,a dog wearing a green hat sitting inside a dark truck cab near the window and mirror,OpenCLIP,5,img20,0.25246185064315796,False,img02,"dog, person"
+Q02,a dog wearing a green hat sitting inside a dark truck cab near the window and mirror,SigLIP2,1,img02,0.20684318244457245,True,img02,"dog, person, truck"
+Q02,a dog wearing a green hat sitting inside a dark truck cab near the window and mirror,SigLIP2,2,img01,0.14285573363304138,False,img02,"dog, person, truck"
+Q02,a dog wearing a green hat sitting inside a dark truck cab near the window and mirror,SigLIP2,3,img21,0.10027159750461578,False,img02,"car, cell phone, dog, person, truck"
+Q02,a dog wearing a green hat sitting inside a dark truck cab near the window and mirror,SigLIP2,4,img14,0.08585871011018753,False,img02,"bed, dog, truck"
+Q02,a dog wearing a green hat sitting inside a dark truck cab near the window and mirror,SigLIP2,5,img20,0.05768819898366928,False,img02,"dog, person"
+Q03,a white and brown spotted dog sitting inside a wire cage next to a bowl,OpenCLIP,1,img11,0.3453782796859741,True,img11,"bed, bowl, dog"
+Q03,a white and brown spotted dog sitting inside a wire cage next to a bowl,OpenCLIP,2,img22,0.274199903011322,False,img11,"bed, cup, dog"
+Q03,a white and brown spotted dog sitting inside a wire cage next to a bowl,OpenCLIP,3,img05,0.2499942183494568,False,img11,"dog, oven"
+Q03,a white and brown spotted dog sitting inside a wire cage next to a bowl,OpenCLIP,4,img01,0.24116666615009308,False,img11,"dog, person, truck"
+Q03,a white and brown spotted dog sitting inside a wire cage next to a bowl,OpenCLIP,5,img39,0.22933126986026764,False,img11,"bench, cat"
+Q03,a white and brown spotted dog sitting inside a wire cage next to a bowl,SigLIP2,1,img11,0.14237931370735168,True,img11,"bed, bowl, dog"
+Q03,a white and brown spotted dog sitting inside a wire cage next to a bowl,SigLIP2,2,img05,0.0794760137796402,False,img11,"dog, oven"
+Q03,a white and brown spotted dog sitting inside a wire cage next to a bowl,SigLIP2,3,img22,0.0218459852039814,False,img11,"bed, cup, dog"
+Q03,a white and brown spotted dog sitting inside a wire cage next to a bowl,SigLIP2,4,img14,0.017116909846663475,False,img11,"bed, dog, truck"
+Q03,a white and brown spotted dog sitting inside a wire cage next to a bowl,SigLIP2,5,img25,0.01665651425719261,False,img11,"bench, dog"
+Q04,a close-up of a brown and black dog lying on grass holding a green ring toy,OpenCLIP,1,img18,0.30412599444389343,True,img18,dog
+Q04,a close-up of a brown and black dog lying on grass holding a green ring toy,OpenCLIP,2,img04,0.26372167468070984,False,img18,"dog, frisbee"
+Q04,a close-up of a brown and black dog lying on grass holding a green ring toy,OpenCLIP,3,img23,0.26162001490592957,False,img18,"car, dog, frisbee"
+Q04,a close-up of a brown and black dog lying on grass holding a green ring toy,OpenCLIP,4,img11,0.22905243933200836,False,img18,"bed, bowl, dog"
+Q04,a close-up of a brown and black dog lying on grass holding a green ring toy,OpenCLIP,5,img47,0.22567212581634521,False,img18,cat
+Q04,a close-up of a brown and black dog lying on grass holding a green ring toy,SigLIP2,1,img18,0.1905267983675003,True,img18,dog
+Q04,a close-up of a brown and black dog lying on grass holding a green ring toy,SigLIP2,2,img19,0.06552101671695709,False,img18,dog
+Q04,a close-up of a brown and black dog lying on grass holding a green ring toy,SigLIP2,3,img04,0.05871839448809624,False,img18,"dog, frisbee"
+Q04,a close-up of a brown and black dog lying on grass holding a green ring toy,SigLIP2,4,img23,0.046266864985227585,False,img18,"car, dog, frisbee"
+Q04,a close-up of a brown and black dog lying on grass holding a green ring toy,SigLIP2,5,img02,0.03669621795415878,False,img18,"dog, person, truck"
+Q05,a fluffy white dog lying on a wooden table next to a newspaper and a white mug,OpenCLIP,1,img22,0.34863293170928955,True,img22,"bed, cup, dog"
+Q05,a fluffy white dog lying on a wooden table next to a newspaper and a white mug,OpenCLIP,2,img25,0.2709292471408844,False,img22,"bench, dog"
+Q05,a fluffy white dog lying on a wooden table next to a newspaper and a white mug,OpenCLIP,3,img35,0.24879968166351318,False,img22,"cat, couch"
+Q05,a fluffy white dog lying on a wooden table next to a newspaper and a white mug,OpenCLIP,4,img11,0.22796964645385742,False,img22,"bed, bowl, dog"
+Q05,a fluffy white dog lying on a wooden table next to a newspaper and a white mug,OpenCLIP,5,img09,0.21871386468410492,False,img22,"bench, dog, person"
+Q05,a fluffy white dog lying on a wooden table next to a newspaper and a white mug,SigLIP2,1,img22,0.20955610275268555,True,img22,"bed, cup, dog"
+Q05,a fluffy white dog lying on a wooden table next to a newspaper and a white mug,SigLIP2,2,img25,0.08479203283786774,False,img22,"bench, dog"
+Q05,a fluffy white dog lying on a wooden table next to a newspaper and a white mug,SigLIP2,3,img27,0.013769526034593582,False,img22,"book, cat, cell phone, chair, remote, scissors"
+Q05,a fluffy white dog lying on a wooden table next to a newspaper and a white mug,SigLIP2,4,img38,0.008217386901378632,False,img22,"book, bowl, cat, chair, couch"
+Q05,a fluffy white dog lying on a wooden table next to a newspaper and a white mug,SigLIP2,5,img14,0.0035977642983198166,False,img22,"bed, dog, truck"
+Q06,a black and white cat wearing a pink knit hat with a pom-pom,OpenCLIP,1,img30,0.3681861162185669,True,img30,cat
+Q06,a black and white cat wearing a pink knit hat with a pom-pom,OpenCLIP,2,img47,0.24795100092887878,False,img30,cat
+Q06,a black and white cat wearing a pink knit hat with a pom-pom,OpenCLIP,3,img35,0.24546387791633606,False,img30,"cat, couch"
+Q06,a black and white cat wearing a pink knit hat with a pom-pom,OpenCLIP,4,img42,0.24526149034500122,False,img30,cat
+Q06,a black and white cat wearing a pink knit hat with a pom-pom,OpenCLIP,5,img44,0.24124018847942352,False,img30,"bench, cat"
+Q06,a black and white cat wearing a pink knit hat with a pom-pom,SigLIP2,1,img30,0.19600233435630798,True,img30,cat
+Q06,a black and white cat wearing a pink knit hat with a pom-pom,SigLIP2,2,img27,0.06274349987506866,False,img30,"book, cat, cell phone, chair, remote, scissors"
+Q06,a black and white cat wearing a pink knit hat with a pom-pom,SigLIP2,3,img34,0.05492331087589264,False,img30,cat
+Q06,a black and white cat wearing a pink knit hat with a pom-pom,SigLIP2,4,img45,0.04910096526145935,False,img30,"bed, book, cat, remote, tv"
+Q06,a black and white cat wearing a pink knit hat with a pom-pom,SigLIP2,5,img42,0.04886184260249138,False,img30,cat
+Q07,a close-up of a tabby cat wearing an orange and black patterned cap with a brim,OpenCLIP,1,img34,0.35888153314590454,True,img34,cat
+Q07,a close-up of a tabby cat wearing an orange and black patterned cap with a brim,OpenCLIP,2,img47,0.2648674547672272,False,img34,cat
+Q07,a close-up of a tabby cat wearing an orange and black patterned cap with a brim,OpenCLIP,3,img30,0.26453036069869995,False,img34,cat
+Q07,a close-up of a tabby cat wearing an orange and black patterned cap with a brim,OpenCLIP,4,img37,0.26084423065185547,False,img34,"car, cat"
+Q07,a close-up of a tabby cat wearing an orange and black patterned cap with a brim,OpenCLIP,5,img35,0.2598486542701721,False,img34,"cat, couch"
+Q07,a close-up of a tabby cat wearing an orange and black patterned cap with a brim,SigLIP2,1,img34,0.23475180566310883,True,img34,cat
+Q07,a close-up of a tabby cat wearing an orange and black patterned cap with a brim,SigLIP2,2,img37,0.07055647671222687,False,img34,"car, cat"
+Q07,a close-up of a tabby cat wearing an orange and black patterned cap with a brim,SigLIP2,3,img30,0.06765443086624146,False,img34,cat
+Q07,a close-up of a tabby cat wearing an orange and black patterned cap with a brim,SigLIP2,4,img35,0.06313607841730118,False,img34,"cat, couch"
+Q07,a close-up of a tabby cat wearing an orange and black patterned cap with a brim,SigLIP2,5,img26,0.060121290385723114,False,img34,"book, cat, keyboard"
+Q08,a dark cat standing on top of an open car engine bay with green grass behind,OpenCLIP,1,img41,0.35535645484924316,True,img41,"car, cat"
+Q08,a dark cat standing on top of an open car engine bay with green grass behind,OpenCLIP,2,img47,0.3141162693500519,False,img41,cat
+Q08,a dark cat standing on top of an open car engine bay with green grass behind,OpenCLIP,3,img37,0.300097793340683,False,img41,"car, cat"
+Q08,a dark cat standing on top of an open car engine bay with green grass behind,OpenCLIP,4,img44,0.25568538904190063,False,img41,"bench, cat"
+Q08,a dark cat standing on top of an open car engine bay with green grass behind,OpenCLIP,5,img35,0.24014000594615936,False,img41,"cat, couch"
+Q08,a dark cat standing on top of an open car engine bay with green grass behind,SigLIP2,1,img41,0.24200811982154846,True,img41,"car, cat"
+Q08,a dark cat standing on top of an open car engine bay with green grass behind,SigLIP2,2,img47,0.10758160054683685,False,img41,cat
+Q08,a dark cat standing on top of an open car engine bay with green grass behind,SigLIP2,3,img37,0.10545486956834793,False,img41,"car, cat"
+Q08,a dark cat standing on top of an open car engine bay with green grass behind,SigLIP2,4,img21,0.052387870848178864,False,img41,"car, cell phone, dog, person, truck"
+Q08,a dark cat standing on top of an open car engine bay with green grass behind,SigLIP2,5,img33,0.04163094982504845,False,img41,"bench, cat"
+Q09,a black and white cat sitting inside a white box while wearing a black pirate hat,OpenCLIP,1,img42,0.3624718487262726,True,img42,cat
+Q09,a black and white cat sitting inside a white box while wearing a black pirate hat,OpenCLIP,2,img27,0.2772347927093506,False,img42,"book, cat, cell phone, chair, remote, scissors"
+Q09,a black and white cat sitting inside a white box while wearing a black pirate hat,OpenCLIP,3,img30,0.2618020176887512,False,img42,cat
+Q09,a black and white cat sitting inside a white box while wearing a black pirate hat,OpenCLIP,4,img35,0.2592458128929138,False,img42,"cat, couch"
+Q09,a black and white cat sitting inside a white box while wearing a black pirate hat,OpenCLIP,5,img47,0.25911563634872437,False,img42,cat
+Q09,a black and white cat sitting inside a white box while wearing a black pirate hat,SigLIP2,1,img42,0.19383014738559723,True,img42,cat
+Q09,a black and white cat sitting inside a white box while wearing a black pirate hat,SigLIP2,2,img30,0.09210485219955444,False,img42,cat
+Q09,a black and white cat sitting inside a white box while wearing a black pirate hat,SigLIP2,3,img27,0.07633911073207855,False,img42,"book, cat, cell phone, chair, remote, scissors"
+Q09,a black and white cat sitting inside a white box while wearing a black pirate hat,SigLIP2,4,img46,0.06062629073858261,False,img42,"cat, toilet"
+Q09,a black and white cat sitting inside a white box while wearing a black pirate hat,SigLIP2,5,img34,0.05529484897851944,False,img42,cat
+Q10,a black and white cat lying on a light blanket behind a dark remote control,OpenCLIP,1,img45,0.3615993559360504,True,img45,"bed, book, cat, remote, tv"
+Q10,a black and white cat lying on a light blanket behind a dark remote control,OpenCLIP,2,img35,0.3149172067642212,False,img45,"cat, couch"
+Q10,a black and white cat lying on a light blanket behind a dark remote control,OpenCLIP,3,img40,0.2669740915298462,False,img45,cat
+Q10,a black and white cat lying on a light blanket behind a dark remote control,OpenCLIP,4,img31,0.2614290416240692,False,img45,"bowl, cat, tv"
+Q10,a black and white cat lying on a light blanket behind a dark remote control,OpenCLIP,5,img47,0.25868913531303406,False,img45,cat
+Q10,a black and white cat lying on a light blanket behind a dark remote control,SigLIP2,1,img45,0.2042994201183319,True,img45,"bed, book, cat, remote, tv"
+Q10,a black and white cat lying on a light blanket behind a dark remote control,SigLIP2,2,img31,0.09534857422113419,False,img45,"bowl, cat, tv"
+Q10,a black and white cat lying on a light blanket behind a dark remote control,SigLIP2,3,img35,0.08512656390666962,False,img45,"cat, couch"
+Q10,a black and white cat lying on a light blanket behind a dark remote control,SigLIP2,4,img36,0.06519126147031784,False,img45,"bed, cat, laptop, person"
+Q10,a black and white cat lying on a light blanket behind a dark remote control,SigLIP2,5,img49,0.05354549363255501,False,img45,"bed, cat, laptop"

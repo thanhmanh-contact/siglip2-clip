@@ -1,0 +1,14 @@
+{
+  "dataset_size": 50,
+  "query_count": 10,
+  "models": {
+    "OpenCLIP": "laion/CLIP-ViT-B-16-laion2B-s34B-b88K",
+    "SigLIP2": "google/siglip2-base-patch16-224"
+  },
+  "methods": [
+    "OpenCLIP cosine similarity",
+    "SigLIP2 cosine similarity"
+  ],
+  "metric": "Hit@5 = queries with >=1 manually relevant image among top 5 / 10 queries",
+  "device": "cuda"
+}

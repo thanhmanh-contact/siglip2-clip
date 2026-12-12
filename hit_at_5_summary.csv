@@ -1,0 +1,3 @@
+﻿method,hit_queries,total_queries,Hit@5,Hit@5_display
+OpenCLIP,10,10,1.0,10/10 (100.0%)
+SigLIP2,10,10,1.0,10/10 (100.0%)
