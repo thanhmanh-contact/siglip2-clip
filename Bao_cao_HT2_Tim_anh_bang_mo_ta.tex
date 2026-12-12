@@ -117,7 +117,7 @@
   \end{tikzpicture}
   \vspace{0.25cm}
   \begin{block}{Ý tưởng}
-    Cả hai mô hình mã hóa ảnh và câu truy vấn thành vector trong không gian chung; vector được chuẩn hóa và xếp hạng theo cosine similarity.
+    Notebook clone repo \texttt{thanhmanh-contact/siglip2-clip}, đưa bộ ảnh vào \texttt{data/images} rồi gọi \texttt{retrieval.py}. Cả hai mô hình mã hóa ảnh và câu truy vấn thành vector, xếp hạng theo cosine similarity.
   \end{block}
 \end{frame}
 
@@ -129,9 +129,9 @@
     \textbf{Checkpoint} & \textbf{Encoder ảnh} & \textbf{Encoder văn bản} & \textbf{Biểu diễn dùng khi truy xuất} \\
     \midrule
     OpenCLIP &
-      ViT-B/32, đầu vào 224$\times$224; chia thành $7\times7=49$ patch. &
+      ViT-B/16, đầu vào 224$\times$224; chia thành $14\times14=196$ patch. &
       Transformer văn bản; BPE, tối đa 77 token. &
-      Embedding chung 512 chiều; tiền xử lý và tokenizer từ OpenCLIP \texttt{ViT-B-32}, trọng số \texttt{laion2b\_s34b\_b79k}. \\
+      Embedding chung 512 chiều; checkpoint \texttt{laion/CLIP-ViT-B-16-laion2B-s34B-b88K} do repo nạp qua Transformers. \\
     SigLIP 2 &
       ViT-B/16, đầu vào 224$\times$224; chia thành $14\times14=196$ patch. &
       Text encoder và tokenizer đi kèm checkpoint; notebook giới hạn truy vấn ở 64 token. &
