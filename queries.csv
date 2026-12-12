@@ -1,0 +1,11 @@
+﻿query_id,query,relevant_ids
+Q01,a dog,
+Q02,a bicycle,
+Q03,"a pizza, sandwich, banana, or cake",
+Q04,a sink,
+Q05,an airplane,
+Q06,sports equipment,
+Q07,a dining table,
+Q08,a cat,
+Q09,a car or bus,
+Q10,a stop sign,
